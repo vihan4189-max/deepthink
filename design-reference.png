@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 60" fill="none">
+  <path d="M10 8h22c12.15 0 22 9.85 22 22s-9.85 22-22 22H10V8zm6 6v32h16c8.84 0 16-7.16 16-16S40.84 14 32 14H16z" fill="#ffffff"/>
+  <circle cx="42" cy="30" r="4" fill="#7c5cff"/>
+  <text x="62" y="26" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" letter-spacing="0.15em" fill="#ffffff">DEEPTHINKING</text>
+  <text x="62" y="44" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="400" letter-spacing="0.25em" fill="#8a8a8a">LABS</text>
+</svg>
